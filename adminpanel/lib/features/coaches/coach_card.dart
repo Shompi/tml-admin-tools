@@ -74,9 +74,37 @@ class _CoachCardState extends State<CoachCard> {
                             "Activo: $isActive",
                             style: theme.textTheme.bodyMedium?.copyWith(
                               fontWeight: FontWeight.bold,
-                              color: coach.is_active ? Colors.green.shade200 : Colors.red.shade500
-                            )
-                          )
+                              color: coach.is_active
+                                  ? Colors.green.shade200
+                                  : Colors.red.shade500,
+                            ),
+                          ),
+                          Spacer(),
+                          Align(
+                            alignment: .bottomRight,
+                            child: MaterialButton(
+                              color: Colors.red.shade800,
+                              
+                              shape: RoundedRectangleBorder(
+                                borderRadius: .circular(64),
+                              ),
+                              padding: .directional(
+                                start: 12,
+                                end: 12,
+                                bottom: 12,
+                                top: 12,
+                              ),
+                              onPressed: () {},
+                              child: Row(
+                                mainAxisSize: .min,
+                                spacing: 8,
+                                children: [
+                                  Icon(Icons.recycling),
+                                  Text("Eliminar"),
+                                ],
+                              ),
+                            ),
+                          ),
                         ],
                       ),
                     ),
