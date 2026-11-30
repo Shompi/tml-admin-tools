@@ -45,7 +45,6 @@ class _PostManagerState extends State<PostManager> {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        AppBar(title: Text("Quill Editor")),
         Expanded(
           child: Padding(
             padding: EdgeInsets.fromLTRB(24, 0, 24, 12),
