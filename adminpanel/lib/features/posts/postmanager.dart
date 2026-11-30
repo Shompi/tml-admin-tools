@@ -35,6 +35,7 @@ class _PostManagerState extends State<PostManager> {
       ),
     );
 
+    // TODO: Send this payload to the API
     final String json = jsonEncode(
       _quillController.document.toDelta().toJson(),
     );
